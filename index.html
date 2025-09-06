@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nombre de la Empresa - Inicio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      /* Pequeña animación para la aparición de las secciones */
+      .fade-in {
+        animation: fadeIn 0.5s ease-in-out;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      /* Asegura que el scroll sea suave */
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-gray-100 dark:bg-gray-900 text-gray-800 dark:text-gray-200 min-h-screen antialiased"
+  >
+    <!-- =========== PÁGINA PRINCIPAL (LANDING) =========== -->
+    <div id="landingPage" class="fade-in">
+      <!-- Cabecera -->
+      <header class="text-center mb-8">
+        <nav
+          class="container mx-auto px-6 py-4 flex justify-between items-center"
+        >
+          <div
+            class="text-3xl sm:text-3xl font-bold text-gray-900 dark:text-white"
+          >
+            <a href="#">Power Ltda.</a>
+          </div>
+          <div class="hidden md:flex items-center space-x-6">
+            <a
+              href="#informacion"
+              class="text-1xl sm:text-1xl font-bold text-gray-900 dark:text-white"
+              >Información</a
+            >
+            <a
+              href="#servicios"
+              class="text-1xl sm:text-1xl font-bold text-gray-900 dark:text-white"
+              >Servicios</a
+            >
+            <a
+              href="pagina2.html"
+              class="text-1xl sm:text-1xl font-bold text-gray-900 dark:text-white"
+              >Plan de Cuentas</a
+            >
+          </div>
+          <!-- <button id="loginBtn" class="bg-blue-600 text-white font-semibold px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-300">
+                    Acceder
+                </button> -->
+        </nav>
+      </header>
+
+      <!-- Contenido Principal -->
+      <main class="container mx-auto px-6 py-12">
+        <!-- Sección de Bienvenida -->
+        <section class="text-center py-20">
+          <h1 class="text-5xl font-bold mb-4">
+            Empresa Comercial "Power" Ltda.
+          </h1>
+          <!-- <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+            Impulsamos el crecimiento de tu empresa con tecnología y estrategias
+            personalizadas. Descubre cómo podemos ayudarte.
+          </p> -->
+        </section>
+
+        <!-- Sección de Información -->
+        <section id="informacion" class="py-20 bg-gray rounded-xl shadow-lg">
+          <div class="max-w-3xl dark:bg-gray-800 mx-auto text-center px-10">
+            <h2 class="text-4xl font-bold mb-6">Sobre Nuestra Empresa</h2>
+            <p class="text-white-600 leading-relaxed">
+              En Power, sabemos que encontrar el par de zapatos perfecto puede
+              marcar la diferencia. No importa si eres un corredor que entrena
+              para su primer maratón o simplemente buscas un calzado cómodo para
+              tus caminatas diarias; estamos aquí para guiarte en cada paso.
+              Nuestro compromiso es con tu comodidad y tu rendimiento. Ofrecemos
+              una experiencia de compra sin complicaciones, con un equipo de
+              expertos listo para ayudarte a encontrar el calzado que se adapte
+              a tu tipo de pie, tu estilo de vida y tus objetivos. Porque tu
+              satisfacción es lo que impulsa nuestra pasión por el deporte.
+              Estamos contigo en cada paso de tu camino deportivo. ¡Únete a
+              nuestra comunidad y vive el deporte al máximo!
+            </p>
+          </div>
+        </section>
+
+        <!-- Sección de Servicios -->
+        <section id="servicios" class="py-20">
+          <div class="max-w-4xl mx-auto text-center px-6">
+            <h2 class="text-4xl font-bold mb-12">Nuestros Servicios</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+              <!-- Servicio 1 -->
+              <div
+                class="p-8 dark:bg-gray-800 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300"
+              >
+                <h3 class="text-2xl font-semibold mb-3">
+                  Garantía extendida o de satisfacción
+                </h3>
+                <p class="text-gray-400">
+                  Ofrecer una garantía que cubra defectos de fabricación o
+                  incluso permitir la devolución del producto si el cliente no
+                  está satisfecho con el rendimiento del zapato en un período de
+                  tiempo determinado.
+                </p>
+              </div>
+              <!-- Servicio 2 -->
+              <div
+                class="p-8 dark:bg-gray-800 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300"
+              >
+                <h3 class="text-2xl font-semibold mb-3">
+                  Servicio de limpieza y mantenimiento
+                </h3>
+                <p class="text-gray-400">
+                  Un servicio de limpieza profesional o la venta de kits de
+                  cuidado para ayudar a los clientes a prolongar la vida útil de
+                  sus zapatos.
+                </p>
+              </div>
+              <!-- Servicio 3 -->
+              <div
+                class="p-8 dark:bg-gray-800 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300"
+              >
+                <h3 class="text-2xl font-semibold mb-3">
+                  Reciclaje de calzado usado
+                </h3>
+                <p class="text-gray-400">
+                  Un programa donde los clientes pueden entregar sus zapatos
+                  viejos para que la empresa los recicle o done, promoviendo la
+                  sostenibilidad y la responsabilidad social.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Pie de página -->
+      <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-6 text-center">
+          <p>
+            &copy; 2025 Power. Todos los derechos reservados.
+          </p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
